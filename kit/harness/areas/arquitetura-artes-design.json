@@ -1,0 +1,22 @@
+{
+  "id": "arquitetura-artes-design",
+  "nome": "Arquitetura e Urbanismo, Artes, Design, Música",
+  "sobrepor": {
+    "citacao_sugerida": "ABNT autor-data",
+    "regras_texto": {
+      "proibir_travessao": false
+    }
+  },
+  "sugestoes": {
+    "estrutura": "memorial descritivo, monografia com projeto, pranchas anexas, portfólio ou produto",
+    "evidencias": "pranchas, maquetes e protótipos fotografados, processo de criação, levantamentos de campo, partituras",
+    "diretrizes_de_relato": "não há diretriz de relato; seguir o regulamento do curso",
+    "etica": "direito autoral e autorização de imagem; licença de obras de terceiros",
+    "figuras": "pranchas em A3 ou A1 (páginas em formato especial, incluídas com pdfpages), plantas com escala, fotografias, partituras",
+    "palavras_chave": [
+      "memorial descritivo TCC arquitetura",
+      "pdfpages incluir prancha LaTeX",
+      "partitura LaTeX lilypond"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "historia-filosofia-letras",
+  "nome": "História, Filosofia, Letras e áreas afins",
+  "sobrepor": {
+    "citacao_sugerida": "ABNT em nota de rodapé ou autor-data, conforme o curso",
+    "regras_texto": {
+      "proibir_footnote": false,
+      "proibir_travessao": false,
+      "padroes_de_data_execucao": []
+    }
+  },
+  "sugestoes": {
+    "estrutura": "monografia clássica ou ensaio; análise de obra, de fontes ou de conceitos",
+    "evidencias": "fontes primárias com acervo, fundo, código e data de consulta; edições usadas das obras analisadas; transcrições",
+    "diretrizes_de_relato": "não há diretriz de relato; seguir o manual do curso",
+    "etica": "Comitê de Ética para história oral e entrevistas; direito autoral de obras reproduzidas",
+    "figuras": "reproduções de documentos e obras com fonte e autorização, mapas históricos",
+    "palavras_chave": [
+      "referência de documento de arquivo ABNT",
+      "história oral termo de cessão",
+      "citação de obra literária edição"
+    ]
+  }
+}

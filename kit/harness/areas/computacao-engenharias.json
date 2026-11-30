@@ -1,0 +1,25 @@
+{
+  "id": "computacao-engenharias",
+  "nome": "Computação, engenharias e ciências exatas",
+  "sobrepor": {
+    "citacao_sugerida": "ABNT autor-data ou numérico; IEEE ou ACM em artigos de evento",
+    "tipos_flutuantes": [
+      "Figura",
+      "Tabela",
+      "Quadro",
+      "Algoritmo"
+    ]
+  },
+  "sugestoes": {
+    "estrutura": "monografia clássica (introdução, revisão, metodologia, desenvolvimento, resultados, discussão, conclusão) ou TCC em formato de artigo",
+    "evidencias": "código versionado (commit), ambiente, comandos, saídas brutas, ensaios de laboratório e normas técnicas aplicadas",
+    "diretrizes_de_relato": "ACM SIGSOFT Empirical Standards (engenharia de software); normas técnicas nos ensaios",
+    "etica": "Comitê de Ética quando houver pesquisa com pessoas (por exemplo, questionário com desenvolvedores)",
+    "figuras": "diagramas em TikZ, gráficos com pgfplots ou exportados de Python, algoritmos em pseudocódigo, desenhos técnicos",
+    "palavras_chave": [
+      "ACM SIGSOFT Empirical Standards",
+      "reproducible research artifact",
+      "norma técnica ABNT <tema>"
+    ]
+  }
+}

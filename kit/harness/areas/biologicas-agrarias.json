@@ -1,0 +1,19 @@
+{
+  "id": "biologicas-agrarias",
+  "nome": "Ciências biológicas, agrárias e ambientais",
+  "sobrepor": {
+    "citacao_sugerida": "ABNT autor-data, ou o estilo do periódico-alvo"
+  },
+  "sugestoes": {
+    "estrutura": "IMRaD ou monografia clássica",
+    "evidencias": "caderno de laboratório ou de campo, protocolos, registros de amostras e coletas, autorizações, planilhas brutas, saídas estatísticas",
+    "diretrizes_de_relato": "ARRIVE (pesquisa com animais), diretrizes do periódico-alvo",
+    "etica": "CEUA (animais); SisGen (patrimônio genético e conhecimento tradicional); SISBIO (coleta em unidades de conservação)",
+    "figuras": "mapas da área de estudo com escala e orientação, fotografias de campo, gráficos exportados do R, estruturas químicas com chemfig",
+    "palavras_chave": [
+      "ARRIVE guidelines",
+      "SisGen cadastro",
+      "SISBIO autorização coleta"
+    ]
+  }
+}

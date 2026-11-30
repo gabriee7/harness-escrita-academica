@@ -1,0 +1,22 @@
+{
+  "id": "direito",
+  "nome": "Direito",
+  "sobrepor": {
+    "citacao_sugerida": "ABNT em nota de rodapé (sistema numérico em nota) ou autor-data, conforme o curso",
+    "regras_texto": {
+      "proibir_footnote": false
+    }
+  },
+  "sugestoes": {
+    "estrutura": "monografia clássica com capítulos temáticos",
+    "evidencias": "legislação e jurisprudência com tribunal, número do processo, relator, data de julgamento e data de acesso; documentos de pesquisa empírica, se houver",
+    "diretrizes_de_relato": "não há diretriz de relato; seguir o manual do curso",
+    "etica": "Comitê de Ética apenas quando houver pesquisa com pessoas",
+    "figuras": "raras; quadros comparativos de legislação ou de decisões",
+    "palavras_chave": [
+      "citação em nota de rodapé ABNT NBR 10520",
+      "referência de jurisprudência ABNT NBR 6023",
+      "Id. Ibid. op. cit. apud"
+    ]
+  }
+}

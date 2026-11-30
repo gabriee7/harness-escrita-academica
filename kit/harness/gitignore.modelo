@@ -1,0 +1,30 @@
+# Arquivos gerados pelo LaTeX
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.loq
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+*.nav
+*.snm
+*.vrb
+
+# Saídas do harness (relatórios, cópia da rodada, compilação)
+harness/saida/
+
+# Dados sensíveis nunca entram no histórico (ajuste os caminhos conforme o perfil)
+dados-brutos/
+
+# Sistema
+.DS_Store
+Thumbs.db
+__pycache__/

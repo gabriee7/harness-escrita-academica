@@ -1,0 +1,20 @@
+{
+  "id": "saude",
+  "nome": "Ciências da saúde (Medicina, Enfermagem, Nutrição, Farmácia, Odontologia, Fisioterapia, Educação Física)",
+  "sobrepor": {
+    "citacao_sugerida": "Vancouver (numérico) ou ABNT, conforme o curso; APA em Psicologia"
+  },
+  "sugestoes": {
+    "estrutura": "IMRaD (introdução, métodos, resultados, discussão) ou TCC em formato de artigo para periódico da área",
+    "evidencias": "protocolo aprovado, parecer do CEP, termo de consentimento, banco de dados anonimizado, plano de análise estatística, saídas do programa estatístico",
+    "diretrizes_de_relato": "CONSORT (ensaio clínico), STROBE (observacional), PRISMA (revisão sistemática), CARE (relato de caso), STARD (acurácia diagnóstica), COREQ ou SRQR (qualitativa)",
+    "etica": "Comitê de Ética em Pesquisa via Plataforma Brasil; registro de ensaio clínico (ReBEC); CEUA para animais",
+    "figuras": "fluxograma de participantes (CONSORT ou PRISMA), gráficos exportados do R, SPSS ou Stata, imagens clínicas com autorização",
+    "palavras_chave": [
+      "EQUATOR Network diretrizes de relato",
+      "Plataforma Brasil",
+      "ReBEC registro ensaio clínico",
+      "Vancouver ICMJE"
+    ]
+  }
+}

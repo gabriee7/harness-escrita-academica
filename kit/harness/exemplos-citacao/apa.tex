@@ -1,0 +1,13 @@
+% Exemplo de preâmbulo para citação APA (7.a edição) com biblatex.
+% Substitui abntex2cite ou natbib: retire o pacote de citação antigo do preâmbulo.
+% Requer os pacotes biblatex e biblatex-apa e o motor biber (o loop escolhe sozinho).
+\usepackage[style=apa,backend=biber]{biblatex}
+\DeclareLanguageMapping{brazilian}{brazilian-apa}  % retire se o trabalho for em inglês
+\addbibresource{referencias.bib}
+
+% No texto:
+%   \parencite{chave}            (Autor, 2020)
+%   \textcite{chave}             Autor (2020)
+%   \parencite[p.~45]{chave}     (Autor, 2020, p. 45)
+% No fim do documento, no lugar da bibliografia antiga:
+%   \printbibliography[title={Referências}]

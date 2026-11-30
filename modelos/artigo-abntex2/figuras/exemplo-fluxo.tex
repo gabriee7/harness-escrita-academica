@@ -1,0 +1,11 @@
+\begin{tikzpicture}[
+  font=\sffamily\scriptsize,
+  etapa/.style={draw=AzulInstitucional,fill=AzulSuave,rounded corners=1.5mm,align=center,text width=30mm,inner sep=4pt,line width=0.75pt},
+  seta/.style={-{Stealth[length=2mm]},line width=0.8pt,draw=black!75}
+]
+\node[etapa] (e1) at (0,0) {\textbf{1. Coleta}\\Dados de entrada};
+\node[etapa] (e2) at (4.2,0) {\textbf{2. Análise}\\Processamento};
+\node[etapa] (e3) at (8.4,0) {\textbf{3. Resultado}\\Saída verificada};
+\draw[seta] (e1) -- (e2);
+\draw[seta] (e2) -- (e3);
+\end{tikzpicture}

@@ -1,0 +1,20 @@
+{
+  "id": "humanas-sociais",
+  "nome": "Ciências humanas e sociais (Educação, Pedagogia, Sociologia, Antropologia, Psicologia social, Serviço Social, Comunicação)",
+  "sobrepor": {
+    "citacao_sugerida": "ABNT autor-data; APA em Psicologia"
+  },
+  "sugestoes": {
+    "estrutura": "monografia clássica ou ensaio; pesquisas empíricas com capítulo de análise e discussão",
+    "evidencias": "roteiros, termos de consentimento, transcrições anonimizadas, diário de campo, registros de observação, documentos analisados, codificação da análise qualitativa",
+    "diretrizes_de_relato": "COREQ ou SRQR (qualitativa); método de análise declarado (conteúdo, temática, discurso)",
+    "etica": "Comitê de Ética em Pesquisa (Resolução CNS 510/2016 para ciências humanas e sociais); autorização de uso de imagem e voz",
+    "figuras": "quadros de categorias, redes de codificação, fotografias de campo com autorização",
+    "palavras_chave": [
+      "Resolução CNS 510/2016",
+      "análise de conteúdo Bardin",
+      "análise temática Braun Clarke",
+      "citação direta longa ABNT recuo 4 cm"
+    ]
+  }
+}

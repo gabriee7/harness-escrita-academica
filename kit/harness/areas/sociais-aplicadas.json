@@ -1,0 +1,18 @@
+{
+  "id": "sociais-aplicadas",
+  "nome": "Ciências sociais aplicadas (Administração, Economia, Contabilidade, Turismo, Ciência da Informação)",
+  "sobrepor": {
+    "citacao_sugerida": "ABNT autor-data"
+  },
+  "sugestoes": {
+    "estrutura": "monografia clássica, estudo de caso, plano de negócios ou TCC em formato de artigo",
+    "evidencias": "questionários e respostas anonimizadas, bases públicas com versão e data de acesso, demonstrações financeiras, saídas de análise estatística ou econométrica",
+    "diretrizes_de_relato": "relato estatístico completo (teste, estatística, p, intervalo de confiança, tamanho de efeito)",
+    "etica": "Comitê de Ética quando houver pesquisa com pessoas; autorização da organização em estudos de caso",
+    "figuras": "gráficos exportados do Excel, R ou Stata em vetor, quadros de construtos",
+    "palavras_chave": [
+      "estudo de caso Yin protocolo",
+      "questionário escala Likert validação"
+    ]
+  }
+}

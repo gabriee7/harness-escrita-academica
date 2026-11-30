@@ -1,0 +1,133 @@
+{
+  "nome": "<título curto do trabalho>",
+  "modelo": "apresentacao-beamer",
+  "arquivo_principal": "main.tex",
+  "fontes_de_chaves": [],
+  "citacao": "sem citações nos slides; remeter ao trabalho",
+  "compilacao": [
+    "pdflatex -interaction=nonstopmode {principal}.tex",
+    "pdflatex -interaction=nonstopmode {principal}.tex"
+  ],
+  "margens_cm": {
+    "esquerda": 3,
+    "direita": 2,
+    "superior": 3,
+    "inferior": 2
+  },
+  "tolerancia_margem_pt": {
+    "horizontal": 5,
+    "inferior": 8
+  },
+  "paginas_isentas_de_margem": [],
+  "limiar_overfull_pt": 0.5,
+  "limiar_sobreposicao": 0.3,
+  "primeira_pagina_textual": 1,
+  "ocupacao_minima": 0,
+  "distancia_maxima_paginas": 1,
+  "tipos_flutuantes": [
+    "Figura",
+    "Tabela",
+    "Quadro"
+  ],
+  "max_paginas_inspecao": 12,
+  "arquivos_de_texto": [
+    "main.tex"
+  ],
+  "capitulo_de_resultados": [],
+  "somente_leitura": [],
+  "comandos_proibidos": [],
+  "confirmar_edicao_tex": true,
+  "extensoes_que_exigem_verificacao": [
+    ".tex",
+    ".bib",
+    ".png",
+    ".jpg",
+    ".pdf"
+  ],
+  "pdf_destino": "",
+  "regras_texto": {
+    "proibir_traco_duplo": false,
+    "traco_duplo_isento_em": [
+      "figuras/"
+    ],
+    "proibir_travessao": false,
+    "proibir_footnote": false,
+    "expressoes_a_evitar": [],
+    "padroes_de_data_execucao": [],
+    "expressoes_por_idioma": {
+      "pt": [
+        "vale ressaltar",
+        "é importante destacar",
+        "nesse contexto",
+        "\\bcrucia(l|is)\\b",
+        "\\brobust[oa]s?\\b",
+        "não apenas .{1,80} mas também",
+        ", e não "
+      ],
+      "en": [
+        "\\bdelve",
+        "it is (important|worth) (to note|noting)",
+        "not only .{1,80} but also",
+        "\\bcrucial\\b",
+        "\\brobust\\b",
+        "in the realm of",
+        "plays a (pivotal|crucial) role",
+        "in today's"
+      ],
+      "es": [
+        "cabe destacar",
+        "es importante (destacar|señalar)",
+        "no solo .{1,80} sino también",
+        "\\bcrucial(es)?\\b",
+        "\\brobust[oa]s?\\b",
+        "en este contexto"
+      ]
+    }
+  },
+  "idioma": "pt",
+  "area": null,
+  "estilos_disponiveis": {
+    "ESC-01": {
+      "descricao": "sem -- no texto",
+      "regras_texto": {
+        "proibir_traco_duplo": true
+      }
+    },
+    "ESC-02": {
+      "descricao": "sem travessão",
+      "regras_texto": {
+        "proibir_travessao": true
+      }
+    },
+    "ESC-03": {
+      "descricao": "sem nota de rodapé explicativa (não usar com citação em nota)",
+      "regras_texto": {
+        "proibir_footnote": true
+      }
+    },
+    "ESC-05": {
+      "descricao": "não anunciar o raciocínio",
+      "regras_texto": {
+        "expressoes_a_evitar": [
+          "por que (isso|esse|essa)\\b",
+          "como se (conecta|conectam)",
+          "vejamos agora"
+        ]
+      }
+    },
+    "EVI-09": {
+      "descricao": "sem datas ou horários de execução de procedimentos",
+      "regras_texto": {
+        "padroes_de_data_execucao": [
+          "\\b\\d{1,2}/\\d{1,2}/\\d{2,4}\\b",
+          "\\b\\d{1,2}h\\d{2}\\b"
+        ]
+      }
+    }
+  },
+  "estilos_ligados": [],
+  "dados_sensiveis": [],
+  "modo_restrito": false,
+  "modo_inicio": "essencial",
+  "pendencias_inicio": []
+}

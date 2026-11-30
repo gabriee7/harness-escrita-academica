@@ -1,0 +1,100 @@
+% ==============================================================================
+% Artigo no padrão ABNT (NBR 6022) com a classe abnTeX2 na opção article.
+% Para revista ou evento com modelo próprio (SBC, IEEE, ACM), use o modelo deles.
+% Substitua os campos entre < >.
+% ==============================================================================
+\documentclass[article,11pt,oneside,a4paper,brazil,sumario=tradicional]{abntex2}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{indentfirst}
+\usepackage[table]{xcolor}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,fit,positioning}
+\usepackage{array,booktabs,tabularx,multirow}
+\usepackage{xurl}
+\usepackage[alf]{abntex2cite}
+
+\definecolor{AzulInstitucional}{HTML}{17365D}
+\definecolor{AzulSuave}{HTML}{EAF0F7}
+
+\titulo{<Título do artigo>}
+\tituloestrangeiro{<Title in English>}
+\autor{<Nome completo do autor>\\ \small <Instituição>, <e-mail institucional>}
+\local{<Cidade>}
+\data{<Ano>}
+
+\makeatletter
+\hypersetup{
+  pdftitle={\@title},
+  pdfauthor={<Nome completo do autor>},
+  pdfkeywords={<palavra-chave 1>}{<palavra-chave 2>},
+  colorlinks=true,
+  linkcolor=AzulInstitucional,
+  citecolor=AzulInstitucional,
+  urlcolor=AzulInstitucional
+}
+\makeatother
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\arquivo}[1]{\nolinkurl{#1}}
+
+\setlength{\parindent}{1.3cm}
+\setlength{\parskip}{0.2cm}
+\setlength{\emergencystretch}{3em}
+
+\begin{document}
+\selectlanguage{brazil}
+\frenchspacing
+
+\maketitle
+
+\begin{resumoumacoluna}
+<Um parágrafo com objetivo, método, resultados e conclusão.>
+
+\vspace{\onelineskip}
+\noindent\textbf{Palavras-chave}: <palavra-chave 1>. <palavra-chave 2>. <palavra-chave 3>.
+\end{resumoumacoluna}
+
+\begin{otherlanguage*}{english}
+\begin{resumoumacoluna}[Abstract]
+<Tradução do resumo.>
+
+\vspace{\onelineskip}
+\noindent\textbf{Keywords}: <keyword 1>. <keyword 2>. <keyword 3>.
+\end{resumoumacoluna}
+\end{otherlanguage*}
+
+\textual
+
+\section{Introdução}
+\label{sec:introducao}
+
+<Texto da introdução.> Exemplo de citação no fluxo da frase, como em \citeonline{exemplo2024}, e entre parênteses \cite{exemplo2024}.
+
+\section{Desenvolvimento}
+\label{sec:desenvolvimento}
+
+<Texto.> A Figura~\ref{fig:exemplo-fluxo} mostra o padrão de figura do modelo.
+
+\begin{figure}[htbp]
+\centering
+\caption{Exemplo de fluxo em três etapas}
+\label{fig:exemplo-fluxo}
+\resizebox{0.85\textwidth}{!}{\input{figuras/exemplo-fluxo}}
+\fonte{elaboração própria}
+\end{figure}
+
+\section{Considerações finais}
+\label{sec:conclusao}
+
+<Texto.>
+
+\postextual
+\bibliography{referencias}
+
+\end{document}

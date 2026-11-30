@@ -1,0 +1,154 @@
+% ==============================================================================
+% TCC, monografia, dissertação ou tese com a classe abnTeX2 (ABNT NBR 14724).
+% Citação autor-data com abntex2cite. Substitua os campos entre < >.
+% ==============================================================================
+\documentclass[12pt,openright,oneside,a4paper,chapter=TITLE,section=TITLE,brazil]{abntex2}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{indentfirst}
+\usepackage[table]{xcolor}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,fit,positioning}
+\usepackage{array,booktabs,tabularx,longtable,multirow}
+\usepackage{needspace}
+\usepackage{xurl}
+\usepackage[alf]{abntex2cite}
+
+% === Cores usadas em figuras e tabelas ===
+\definecolor{AzulInstitucional}{HTML}{17365D}
+\definecolor{AzulSuave}{HTML}{EAF0F7}
+\definecolor{CinzaSuave}{HTML}{F4F6F8}
+\definecolor{LinhaTabela}{HTML}{CBD5E1}
+
+% === Dados do trabalho: idênticos em capa, folha de rosto, aprovação e metadados ===
+\titulo{<Título do trabalho>}
+\autor{<Nome completo do autor>}
+\local{<Cidade>}
+\data{<Ano>}
+\orientador{<Prof. Dr. Nome do orientador>}
+\instituicao{<NOME DA INSTITUIÇÃO>\par <CENTRO OU FACULDADE>\par <DEPARTAMENTO OU CURSO>}
+\tipotrabalho{<Trabalho de Conclusão de Curso>}
+\preambulo{<Tipo do trabalho> apresentado ao <departamento> da <instituição>, como requisito parcial para obtenção do grau de <grau> em <curso>.}
+
+\makeatletter
+\hypersetup{
+  pdftitle={\@title},
+  pdfauthor={\@author},
+  pdfsubject={\imprimirpreambulo},
+  pdfkeywords={<palavra-chave 1>}{<palavra-chave 2>}{<palavra-chave 3>},
+  colorlinks=true,
+  linkcolor=AzulInstitucional,
+  citecolor=AzulInstitucional,
+  urlcolor=AzulInstitucional,
+  bookmarksdepth=4
+}
+\makeatother
+
+% === Colunas e comandos de apoio (\fonte já vem da classe) ===
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\arquivo}[1]{\nolinkurl{#1}}
+
+\setlength{\parindent}{1.3cm}
+\setlength{\parskip}{0.2cm}
+\setlength{\emergencystretch}{3em}
+
+\makeindex
+
+\begin{document}
+\selectlanguage{brazil}
+\frenchspacing
+
+% === Pré-textuais ===
+\imprimircapa
+\imprimirfolhaderosto
+
+\begin{folhadeaprovacao}
+\begin{center}
+{\ABNTEXchapterfont\large\imprimirautor}
+\vspace*{\fill}\vspace*{\fill}
+\begin{center}\ABNTEXchapterfont\bfseries\Large\imprimirtitulo\end{center}
+\vspace*{\fill}
+\hspace{.45\textwidth}
+\begin{minipage}{.5\textwidth}\imprimirpreambulo\end{minipage}%
+\vspace*{\fill}
+\end{center}
+
+Aprovado em \rule{1.2cm}{0.4pt} de \rule{3.5cm}{0.4pt} de \rule{1.5cm}{0.4pt}.
+
+\begin{center}
+{\bfseries <COMISSÃO EXAMINADORA ou BANCA EXAMINADORA>}
+\end{center}
+
+\assinatura{\textbf{\imprimirorientador} \\ <Instituição> \\ Orientador}
+\assinatura{\textbf{<Prof. Dr. Nome do avaliador>} \\ <Instituição>}
+\assinatura{\textbf{<Profa. Dra. Nome da avaliadora>} \\ <Instituição>}
+
+\begin{center}
+\vspace*{0.5cm}
+{\large\imprimirlocal}
+\par
+{\large\imprimirdata}
+\vspace*{1cm}
+\end{center}
+\end{folhadeaprovacao}
+
+\begin{agradecimentos}
+<Texto dos agradecimentos, escrito pelo autor.>
+\end{agradecimentos}
+
+\setlength{\absparsep}{18pt}
+\begin{resumo}
+<Um parágrafo com objetivo, método, resultados e conclusão.>
+
+\textbf{Palavras-chave}: <palavra-chave 1>. <palavra-chave 2>. <palavra-chave 3>.
+\end{resumo}
+
+\begin{resumo}[Abstract]
+\begin{otherlanguage*}{english}
+<Tradução do resumo.>
+
+\vspace{\onelineskip}
+\noindent\textbf{Keywords}: <keyword 1>. <keyword 2>. <keyword 3>.
+\end{otherlanguage*}
+\end{resumo}
+
+\pdfbookmark[0]{\listfigurename}{lof}
+\listoffigures*
+\cleardoublepage
+
+\pdfbookmark[0]{\listtablename}{lot}
+\listoftables*
+\cleardoublepage
+
+\begin{siglas}
+\item[ABNT] Associação Brasileira de Normas Técnicas
+\item[PDF] Portable Document Format
+\end{siglas}
+
+\pdfbookmark[0]{\contentsname}{toc}
+\tableofcontents*
+\cleardoublepage
+
+% === Textuais ===
+\textual
+\include{capitulos/01_introducao}
+\include{capitulos/02_desenvolvimento}
+\include{capitulos/03_conclusao}
+
+% === Pós-textuais ===
+\postextual
+\bibliography{referencias}
+
+\begin{apendicesenv}
+\partapendices
+\chapter{<Título do apêndice>}
+\label{ap:a}
+<Conteúdo elaborado pelo autor.>
+\end{apendicesenv}
+
+\end{document}

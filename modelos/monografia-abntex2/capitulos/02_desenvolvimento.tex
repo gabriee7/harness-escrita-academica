@@ -1,0 +1,33 @@
+% ==============================================================================
+% Capítulo 2: Desenvolvimento
+% ==============================================================================
+\chapter{Desenvolvimento}
+\label{cap:desenvolvimento}
+
+<Texto do desenvolvimento.> A Figura~\ref{fig:exemplo-fluxo} mostra o padrão de figura do modelo: legenda acima, conteúdo em arquivo próprio e fonte abaixo.
+
+\begin{figure}[htbp]
+\centering
+\caption{Exemplo de fluxo em três etapas}
+\label{fig:exemplo-fluxo}
+\resizebox{0.8\textwidth}{!}{\input{figuras/exemplo-fluxo}}
+\fonte{elaboração própria}
+\end{figure}
+
+A Tabela~\ref{tab:exemplo} mostra o padrão de tabela, com colunas que quebram linha e o arquivo citado com \verb|\arquivo|, como \arquivo{dados/saida.json}.
+
+\begin{table}[htbp]
+\centering
+\caption{Exemplo de tabela}
+\label{tab:exemplo}
+\small
+\begin{tabularx}{\textwidth}{@{}P{3.2cm}YP{2.2cm}@{}}
+\toprule
+\textbf{Item} & \textbf{Descrição} & \textbf{Valor} \\
+\midrule
+Primeiro & Texto que pode ocupar mais de uma linha sem estourar a margem. & 15,6~ms \\
+Segundo & Número com vírgula decimal e ponto de milhar. & 3.288 \\
+\bottomrule
+\end{tabularx}
+\fonte{elaboração própria}
+\end{table}

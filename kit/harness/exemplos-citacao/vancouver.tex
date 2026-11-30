@@ -1,0 +1,11 @@
+% Exemplo de preâmbulo para citação Vancouver (numérica, por ordem de citação) com biblatex.
+% Substitui abntex2cite ou natbib: retire o pacote de citação antigo do preâmbulo.
+% Requer os pacotes biblatex e biblatex-vancouver e o motor biber (o loop escolhe sozinho).
+\usepackage[style=vancouver,backend=biber]{biblatex}
+\addbibresource{referencias.bib}
+
+% No texto:
+%   \cite{chave}                 [1]
+%   \cite{chave1,chave2}         [1,2]
+% No fim do documento, no lugar da bibliografia antiga:
+%   \printbibliography[title={Referências}]

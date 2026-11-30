@@ -1,0 +1,82 @@
+% ==============================================================================
+% Slides da defesa (beamer, 16:9). Substitua os campos entre < >.
+% Figuras e tabelas vêm do trabalho, sem redesenho.
+% ==============================================================================
+\documentclass[aspectratio=169,11pt]{beamer}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{booktabs,tabularx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,fit,positioning}
+
+\definecolor{AzulInstitucional}{HTML}{17365D}
+\definecolor{AzulSuave}{HTML}{EAF0F7}
+\usetheme{default}
+\setbeamercolor{frametitle}{fg=AzulInstitucional}
+\setbeamercolor{title}{fg=AzulInstitucional}
+\setbeamercolor{structure}{fg=AzulInstitucional}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\fonte}[1]{\par\vspace{2pt}{\centering\scriptsize Fonte: #1.\par}}
+
+\title{<Título do trabalho>}
+\author{<Nome completo do autor>\\[2pt]\small Orientador: <Prof. Dr. Nome do orientador>}
+\institute{<Instituição>\\<Curso>}
+\date{<Cidade>, <ano>}
+
+\begin{document}
+
+\begin{frame}
+\titlepage
+\end{frame}
+
+\begin{frame}{Problema}
+\begin{itemize}
+\item <O problema concreto, em uma frase.>
+\item <O que já existe e o que falta.>
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Objetivo}
+<Objetivo geral, como está no trabalho.>
+\end{frame}
+
+\begin{frame}{Método}
+\begin{figure}
+\centering
+\resizebox{0.85\textwidth}{!}{\input{figuras/exemplo-fluxo}}
+\fonte{elaboração própria}
+\end{figure}
+\end{frame}
+
+\begin{frame}{Resultados principais}
+\begin{table}
+\centering
+\small
+\begin{tabularx}{0.8\textwidth}{@{}YY@{}}
+\toprule
+\textbf{Item} & \textbf{Resultado} \\
+\midrule
+<Resultado 1> & <valor> \\
+<Resultado 2> & <valor> \\
+\bottomrule
+\end{tabularx}
+\fonte{elaboração própria}
+\end{table}
+\end{frame}
+
+\begin{frame}{Conclusão e trabalhos futuros}
+\begin{itemize}
+\item <Resposta à pergunta de pesquisa.>
+\item <Limitação principal.>
+\item <Trabalho futuro.>
+\end{itemize}
+\end{frame}
+
+\end{document}

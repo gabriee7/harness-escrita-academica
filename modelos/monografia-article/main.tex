@@ -1,0 +1,238 @@
+% ==============================================================================
+% Monografia na classe article, com elementos pré-textuais escritos à mão
+% e lista de referências ABNT montada à mão (natbib autor-data).
+% Substitua os campos entre < > pelos dados confirmados pelo autor.
+% ==============================================================================
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,left=3cm,right=2cm,top=3cm,bottom=2cm,headheight=15pt]{geometry}
+\usepackage{setspace}
+\usepackage{amsmath,amssymb}
+\usepackage[table]{xcolor}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,fit,positioning}
+\usepackage{array,booktabs,tabularx,longtable,multirow}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{newfloat}
+\usepackage{needspace}
+\usepackage{tcolorbox}
+\usepackage{xurl}
+\usepackage[round,authoryear]{natbib}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+
+% === Ambientes flutuantes próprios ===
+\DeclareFloatingEnvironment[fileext=loq,listname={Lista de Quadros},name=Quadro,placement=htbp]{quadro}
+\captionsetup[quadro]{font=small,labelfont=bf,justification=centering}
+
+% === Cores usadas em figuras e tabelas ===
+\definecolor{AzulInstitucional}{HTML}{17365D}
+\definecolor{AzulSuave}{HTML}{EAF0F7}
+\definecolor{CinzaSuave}{HTML}{F4F6F8}
+\definecolor{VerdeSuave}{HTML}{E9F4EE}
+\definecolor{AmareloSuave}{HTML}{FFF5DA}
+\definecolor{LinhaTabela}{HTML}{CBD5E1}
+
+% === Metadados do PDF: idênticos à capa e à folha de rosto ===
+\hypersetup{
+  unicode=true,
+  hypertexnames=false,
+  colorlinks=true,
+  linkcolor=AzulInstitucional,
+  citecolor=AzulInstitucional,
+  urlcolor=AzulInstitucional,
+  pdfauthor={<Nome completo do autor>},
+  pdftitle={<Título do trabalho>},
+  pdfsubject={<Tipo do trabalho> em <curso>},
+  pdfkeywords={<palavra-chave 1>, <palavra-chave 2>, <palavra-chave 3>}
+}
+
+% === Texto ===
+\setstretch{1.5}
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0.16em}
+\setlength{\emergencystretch}{3em}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.23}
+\setlist[itemize]{leftmargin=1.35cm,itemsep=0.2em,topsep=0.35em}
+\setlist[enumerate]{leftmargin=1.35cm,itemsep=0.2em,topsep=0.35em}
+\setcitestyle{authoryear,open={(},close={)},aysep={,},citesep={;}}
+\captionsetup{font=small,labelfont=bf,justification=centering}
+\renewcommand{\refname}{Referências}
+\renewcommand{\bibsection}{\section*{Referências}\addcontentsline{toc}{section}{Referências}}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+
+% === Títulos das listas e do sumário, centralizados ===
+\makeatletter
+\renewcommand{\@pnumwidth}{2em}
+\renewcommand{\@tocrmarg}{3.5em}
+\renewcommand{\tableofcontents}{\section*{\centering\contentsname}\@starttoc{toc}}
+\renewcommand{\listoffigures}{\section*{\centering\listfigurename}\@starttoc{lof}}
+\renewcommand{\listoftables}{\section*{\centering\listtablename}\@starttoc{lot}}
+\renewcommand{\listofquadros}{\section*{\centering Lista de Quadros}\@starttoc{loq}}
+\makeatother
+
+% === Cada seção de nível 1 começa em página nova; títulos não ficam sozinhos no pé da página ===
+\let\secaooriginal\section
+\renewcommand{\section}{\clearpage\secaooriginal}
+\let\subsecaooriginal\subsection
+\renewcommand{\subsection}{\Needspace{6\baselineskip}\subsecaooriginal}
+\let\subsubsecaooriginal\subsubsection
+\renewcommand{\subsubsection}{\Needspace{5\baselineskip}\subsubsecaooriginal}
+
+% === Colunas e comandos de apoio ===
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\arquivo}[1]{\nolinkurl{#1}}
+\newcommand{\fonte}[1]{\par\vspace{2pt}{\centering\footnotesize Fonte: #1.\par}\vspace{4pt}}
+\newcommand{\nota}[1]{{\footnotesize\noindent Nota: #1.\par}\vspace{4pt}}
+
+% === Posição dos flutuantes ===
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{12pt plus 1fil}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.5}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.85}
+\setcounter{topnumber}{2}
+\setcounter{totalnumber}{3}
+
+\begin{document}
+% === Numeração contada a partir da folha de rosto e exibida a partir da introdução ===
+\fancypagestyle{abnt}{\fancyhf{}\fancyhead[R]{\thepage}\renewcommand{\headrulewidth}{0pt}}
+\pagestyle{empty}
+\pagenumbering{arabic}
+
+% === Capa ===
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{center}
+{\large\bfseries <NOME DA INSTITUIÇÃO>\par}
+{\large\bfseries <CENTRO OU FACULDADE>\par}
+{\large\bfseries <DEPARTAMENTO OU CURSO>\par}
+\vspace{2.0cm}
+{\large <Nome completo do autor>\par}
+\vspace{4.2cm}
+{\LARGE\bfseries <Título do trabalho>\par}
+\vfill
+{\large <Cidade>\par}
+\vspace{0.2cm}
+{\large <Ano>\par}
+\end{center}
+\end{titlepage}
+
+% === Folha de rosto ===
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{center}
+\vspace*{1.0cm}
+{\large <Nome completo do autor>\par}
+\vspace{2.6cm}
+{\Large\bfseries <Título do trabalho>\par}
+\vspace{2.0cm}
+\hfill
+\begin{minipage}{0.55\textwidth}
+<Tipo do trabalho> apresentado ao <departamento> da <instituição>, como requisito parcial para obtenção do grau de <grau> em <curso>.
+
+\vspace{0.4cm}
+Orientador: <Prof. Dr. Nome do orientador>
+\end{minipage}
+\vfill
+{\large <Cidade>\par}
+\vspace{0.2cm}
+{\large <Ano>\par}
+\end{center}
+\end{titlepage}
+\setcounter{page}{2}
+
+% === Folha de aprovação ===
+\begin{center}
+{\large <Nome completo do autor>\par}
+\vspace{0.8cm}
+{\Large\bfseries <Título do trabalho>\par}
+\end{center}
+\vspace{0.8cm}
+\noindent\hfill\begin{minipage}{0.55\textwidth}
+<Tipo do trabalho> apresentado ao <departamento> da <instituição>, como requisito parcial para obtenção do grau de <grau> em <curso>.
+\end{minipage}
+
+\vspace{1.0cm}
+\noindent Aprovado em \rule{1.2cm}{0.4pt} de \rule{3.5cm}{0.4pt} de \rule{1.5cm}{0.4pt}.
+
+\vspace{0.8cm}
+\begin{center}
+{\bfseries <COMISSÃO EXAMINADORA ou BANCA EXAMINADORA>\par}
+\vspace{1.2cm}
+\rule{9cm}{0.4pt}\par
+<Prof. Dr. Nome do orientador>\par
+<Instituição>\par
+Orientador\par
+\vspace{1.2cm}
+\rule{9cm}{0.4pt}\par
+<Prof. Dr. Nome do avaliador>\par
+<Instituição>\par
+\vspace{1.2cm}
+\rule{9cm}{0.4pt}\par
+<Profa. Dra. Nome da avaliadora>\par
+<Instituição>\par
+\end{center}
+\clearpage
+
+% === Agradecimentos (opcional, texto do autor) ===
+\section*{\centering Agradecimentos}
+<Texto dos agradecimentos, escrito pelo autor.>
+\clearpage
+
+% === Resumo ===
+\section*{\centering Resumo}
+<Um parágrafo com objetivo, método, resultados e conclusão.>
+
+\vspace{0.4cm}
+\noindent\textbf{Palavras-chave:} <palavra-chave 1>; <palavra-chave 2>; <palavra-chave 3>.
+
+\clearpage
+\section*{\centering Abstract}
+<Tradução do resumo.>
+
+\vspace{0.4cm}
+\noindent\textbf{Keywords:} <keyword 1>; <keyword 2>; <keyword 3>.
+
+\clearpage
+\listoffigures
+
+\clearpage
+\listoftables
+
+\clearpage
+\input{lista_siglas}
+
+\clearpage
+\tableofcontents
+
+\clearpage
+\pagestyle{abnt}
+
+\input{secoes/01_introducao}
+\input{secoes/02_desenvolvimento}
+\input{secoes/03_conclusao}
+
+\clearpage
+\input{referencias_formatadas}
+
+\clearpage
+\input{apendices/apendice_a}
+
+\end{document}
